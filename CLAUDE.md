@@ -55,17 +55,29 @@ conversationally. That discussion is for the user's own understanding and is
 **not** persisted back into the topic file unless they explicitly ask for
 something to be added.
 
+### Source priority
+
+Strong preference for primary sources: company/organizational blogs (e.g.
+engineering blogs, official announcements) and research papers. When
+falling back to web search, favor these over established news sites that
+just summarize what a primary source already said. If a secondary article
+is the only thing covering a development, trace it back to the primary
+source (the original blog post, paper, filing, etc.) and link that instead
+of, or in addition to, the secondary writeup.
+
 ## Digest entry format
 
 ```markdown
 ## YYYY-MM-DD
 
-- **Headline** — 1-3 sentence summary of what happened and why it matters. (Source Name)
+- **Headline** — 1-3 sentence summary of what happened and why it matters. ([Source Name](https://example.com/article))
 - **Headline** — ...
 ```
 
-Keep entries factual and concise. Favor signal over volume — a short digest
-with a few genuinely relevant items beats an exhaustive list.
+Always include a working link to the original source for every item — never
+summarize without one. Keep entries factual and concise. Favor signal over
+volume — a short digest with a few genuinely relevant items beats an
+exhaustive list.
 
 ## Sources
 

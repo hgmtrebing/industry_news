@@ -4,6 +4,14 @@ Fixed, curated sources per topic. When generating a digest, search these thoroug
 
 ## Artificial Intelligence
 
+- https://www.anthropic.com/news
+- https://openai.com/news/
+- https://blog.google/innovation-and-ai/technology/developers-tools/
+- https://deepmind.google/blog/
+- https://mistral.ai/news/
+- https://www.microsoft.com/en-us/research/blog/
+- https://www.amazon.science/blog
+
 ## Semiconductors
 
 ## Embedded/Firmware
